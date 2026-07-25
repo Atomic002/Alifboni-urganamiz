@@ -1,1 +1,2 @@
 # Alifboni-urganamiz
+google.com, pub-6629898898338853, DIRECT, f08c47fec0942fa0
